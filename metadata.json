@@ -1,0 +1,6 @@
+{
+  "name": "PT. Sampurna Sistem Indonesia - Mesin Industri Modern",
+  "description": "Landing page, katalog produk mesin industri modern, konsultasi AI, dan formulir penawaran harga resmi PT. Sampurna Sistem Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
